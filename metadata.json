@@ -1,0 +1,6 @@
+{
+  "name": "SOS Game",
+  "description": "A stylish mobile SOS board game featuring 3D rounded tiles, glowing highlights, animated SOS line connections, single player AI, and custom themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
